@@ -1,0 +1,27 @@
+# Environments and Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+.venv
+venv/
+ENV/
+env.bak/
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# IDE and OS Files
+.vscode/
+.idea/
+.DS_Store
+
+# LangChain Specific
+.langgraph_api/   
